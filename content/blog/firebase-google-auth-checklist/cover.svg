@@ -1,0 +1,42 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0C1222"/>
+      <stop offset="0.5" stop-color="#102A43"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="shield" x1="662" y1="162" x2="940" y2="688" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FDE68A"/>
+      <stop offset="0.48" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#34D399"/>
+    </linearGradient>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="28" stdDeviation="32" flood-color="#020617" flood-opacity="0.46"/>
+    </filter>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feBlend in="SourceGraphic" in2="blur" mode="screen"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <circle cx="288" cy="246" r="190" fill="#FBBF24" opacity="0.12"/>
+  <circle cx="1288" cy="646" r="260" fill="#22D3EE" opacity="0.14"/>
+  <path d="M180 690H1420" stroke="#93C5FD" stroke-width="2" stroke-dasharray="10 18" opacity="0.24"/>
+  <g filter="url(#shadow)">
+    <rect x="230" y="228" width="430" height="392" rx="34" fill="#F8FAFC"/>
+    <rect x="940" y="228" width="430" height="392" rx="34" fill="#F8FAFC"/>
+    <path d="M800 132L986 214V362C986 522 910 630 800 690C690 630 614 522 614 362V214L800 132Z" fill="#07111F"/>
+    <path d="M800 168L946 232V360C946 496 884 586 800 636C716 586 654 496 654 360V232L800 168Z" fill="url(#shield)" opacity="0.96"/>
+  </g>
+  <path d="M332 330H558M332 386H506M332 494H558M332 550H460" stroke="#CBD5E1" stroke-width="20" stroke-linecap="round"/>
+  <rect x="332" y="426" width="218" height="48" rx="16" fill="#EFF6FF"/>
+  <path d="M1042 340H1264M1042 398H1200M1042 510H1264M1042 568H1160" stroke="#CBD5E1" stroke-width="20" stroke-linecap="round"/>
+  <rect x="1042" y="448" width="222" height="48" rx="16" fill="#ECFDF5"/>
+  <g filter="url(#glow)">
+    <path d="M748 374L786 414L866 322" stroke="#FFFFFF" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M660 408H584C538 408 514 382 514 346V314M940 408H1016C1062 408 1086 382 1086 346V314" stroke="#67E8F9" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="514" cy="314" r="14" fill="#FBBF24"/>
+    <circle cx="1086" cy="314" r="14" fill="#34D399"/>
+  </g>
+  <text x="252" y="730" fill="#E0F2FE" font-family="Inter, Arial, sans-serif" font-size="52" font-weight="800">Google auth, server sessions, protected routes</text>
+</svg>

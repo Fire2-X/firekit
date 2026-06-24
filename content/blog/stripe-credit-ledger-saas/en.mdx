@@ -1,0 +1,62 @@
+import { BlogLayout } from "@/features/blog/components/blog-layout";
+
+export const blog = {
+  author: { name: "StartKit Team", src: "/avatar.jpeg" },
+  date: "2026-05-25",
+  title: "Designing a Credit Ledger for Stripe-Powered SaaS",
+  description:
+    "Why AI SaaS products need both a fast credit balance and an auditable ledger when billing is powered by Stripe.",
+  image: "/blog-assets/stripe-credit-ledger-saas/cover.svg",
+};
+
+export const metadata = {
+  title: blog.title,
+  description: blog.description,
+  openGraph: {
+    images: [blog.image],
+  },
+};
+
+export default (props) => <BlogLayout blog={blog} {...props} />;
+
+## Credits are product state, not just billing copy
+
+AI products often charge for usage. A customer subscribes to a plan, receives a registration bonus, or gets monthly credits. The UI may show one number, but the backend needs a full accounting trail.
+
+That is why a serious SaaS starter should keep two records:
+
+- `user.credits` for fast balance reads
+- `credit_ledger` for the audit trail
+
+The balance makes dashboards fast. The ledger explains how the balance got there.
+
+## Stripe tells you money moved
+
+Stripe is the payment source of truth. It tells your app that checkout completed, a subscription renewed, or a refund happened. Your app still owns the product effect of that event.
+
+For credit products, that effect is usually a ledger entry plus a balance update inside one transaction. If those two writes drift apart, support teams lose trust in the admin panel.
+
+## Idempotency is not optional
+
+Webhooks can be retried. Your app may receive the same Stripe event more than once. The webhook service should record processed events or use stable payment identifiers so repeated delivery does not grant credits twice.
+
+The rule is simple: one paid event should create one product grant.
+
+## Refund provider failures
+
+AI generation flows often deduct credits before calling a provider. If the provider fails after deduction, users should not pay for a failed attempt.
+
+A compensation helper keeps this path explicit:
+
+1. Deduct credits.
+2. Call the AI provider.
+3. If provider work fails, refund the deduction.
+4. Record each change in the ledger.
+
+This is easier to reason about than hiding refunds inside generic error handling.
+
+## Build admin tools around the ledger
+
+Admins should be able to see why a user has a balance, not just edit the number. Ledger-first operations make manual grants, corrections, and refunds traceable.
+
+If a support ticket asks, "Why did my credits disappear?", the answer should be visible in the database without guessing.

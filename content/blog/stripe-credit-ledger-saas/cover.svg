@@ -1,0 +1,38 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111827"/>
+      <stop offset="0.48" stop-color="#1E293B"/>
+      <stop offset="1" stop-color="#07111F"/>
+    </linearGradient>
+    <linearGradient id="coin" x1="590" y1="142" x2="1010" y2="694" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FDE68A"/>
+      <stop offset="0.52" stop-color="#F59E0B"/>
+      <stop offset="1" stop-color="#B45309"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="28" stdDeviation="34" flood-color="#020617" flood-opacity="0.45"/>
+    </filter>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feBlend in="SourceGraphic" in2="blur" mode="screen"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <path d="M180 692C350 590 492 640 650 536C802 436 800 302 982 238C1146 180 1286 236 1442 152" stroke="#38BDF8" stroke-width="4" opacity="0.22"/>
+  <g filter="url(#shadow)">
+    <rect x="218" y="198" width="448" height="452" rx="30" fill="#F8FAFC"/>
+    <rect x="934" y="198" width="448" height="452" rx="30" fill="#F8FAFC"/>
+    <circle cx="800" cy="420" r="190" fill="url(#coin)"/>
+  </g>
+  <path d="M292 284H536M292 348H596M292 412H554M292 476H610M292 540H506" stroke="#CBD5E1" stroke-width="20" stroke-linecap="round"/>
+  <rect x="292" y="596" width="240" height="34" rx="17" fill="#DCFCE7"/>
+  <path d="M1008 284H1252M1008 348H1312M1008 412H1270M1008 476H1326M1008 540H1222" stroke="#CBD5E1" stroke-width="20" stroke-linecap="round"/>
+  <rect x="1008" y="596" width="240" height="34" rx="17" fill="#FEF3C7"/>
+  <g filter="url(#glow)">
+    <path d="M760 314H846C894 314 926 340 926 380C926 420 894 446 846 446H744V526H884" stroke="#FFFFFF" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M800 262V578" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round"/>
+    <path d="M650 420H558M1050 420H958" stroke="#67E8F9" stroke-width="10" stroke-linecap="round"/>
+  </g>
+  <text x="260" y="752" fill="#E0F2FE" font-family="Inter, Arial, sans-serif" font-size="50" font-weight="800">Stripe events become auditable credit ledger entries</text>
+</svg>

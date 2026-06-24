@@ -1,0 +1,88 @@
+{
+  "sidebar": {
+    "home": "工具中心",
+    "xiaohongshu": "小红书文案",
+    "title": "AI 工具中心",
+    "subtitle": "创作者工作台",
+    "credits": "积分余额",
+    "topUp": "快速充值"
+  },
+  "home": {
+    "title": "AI 工具中心",
+    "subtitle": "面向内容创作者的生产工作台。选择工具、消耗积分、保存生成历史。",
+    "xiaohongshu": {
+      "title": "小红书爆款文案生成",
+      "description": "为通用小红书博主生成标题、封面文案、正文、标签和评论引导。",
+      "cta": "开始生成"
+    }
+  },
+  "xiaohongshu": {
+    "title": "小红书爆款文案生成",
+    "subtitle": "每次消耗 20 积分，生成一套标题、封面文案、正文、标签和评论引导。",
+    "form": {
+      "title": "生成设置",
+      "subtitle": "填写主题、人群和卖点，生成一套可改写发布的小红书内容。",
+      "generate": "消耗 {credits} 积分生成",
+      "generating": "生成中..."
+    },
+    "fields": {
+      "topic": "内容主题",
+      "audience": "目标人群",
+      "contentType": "内容类型",
+      "keyPoints": "核心卖点/要点",
+      "tone": "语气风格",
+      "length": "正文长度",
+      "mustInclude": "必须包含词",
+      "avoid": "避免提到",
+      "conversionFocused": "偏带货转化",
+      "conversionDescription": "生成时加入自然的行动引导，不写硬广。"
+    },
+    "placeholders": {
+      "topic": "例如：夏天通勤防晒",
+      "audience": "例如：25-35 岁上班族女生",
+      "keyPoints": "写下产品特点、使用场景、痛点、真实体验等",
+      "mustInclude": "例如：清爽、不搓泥",
+      "avoid": "例如：医美、绝对化表达"
+    },
+    "contentTypes": {
+      "recommendation": "种草推荐",
+      "review": "真实测评",
+      "avoidPitfalls": "避坑清单",
+      "tutorial": "干货教程",
+      "emotional": "情绪共鸣",
+      "collection": "好物合集"
+    },
+    "tones": {
+      "friendly": "真实朋友感",
+      "professional": "专业干货",
+      "playful": "轻松活泼",
+      "sharp": "犀利避坑",
+      "healing": "温柔治愈"
+    },
+    "lengths": {
+      "short": "短：150-250 字",
+      "medium": "中：300-500 字",
+      "long": "长：600-800 字"
+    },
+    "result": {
+      "title": "生成结果",
+      "subtitle": "结果会自动保存到右侧历史记录。",
+      "empty": "填写左侧表单后开始生成，结果会显示在这里。",
+      "titles": "标题",
+      "cover": "封面文案",
+      "body": "正文",
+      "hashtags": "标签",
+      "comment": "评论区引导",
+      "strategy": "写作策略"
+    },
+    "history": {
+      "title": "最近历史",
+      "subtitle": "仅显示小红书文案生成记录。",
+      "empty": "暂无生成历史。"
+    },
+    "errors": {
+      "generic": "生成失败，请稍后重试。"
+    }
+  }
+}
+

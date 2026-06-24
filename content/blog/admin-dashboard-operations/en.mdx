@@ -1,0 +1,63 @@
+import { BlogLayout } from "@/features/blog/components/blog-layout";
+
+export const blog = {
+  author: { name: "StartKit Team", src: "/avatar.jpeg" },
+  date: "2026-05-24",
+  title: "What an Admin Dashboard Should Do on Day One",
+  description:
+    "The operational admin screens every early AI SaaS needs: users, credits, subscriptions, and safe manual corrections.",
+  image: "/blog-assets/admin-dashboard-operations/cover.svg",
+};
+
+export const metadata = {
+  title: blog.title,
+  description: blog.description,
+  openGraph: {
+    images: [blog.image],
+  },
+};
+
+export default (props) => <BlogLayout blog={blog} {...props} />;
+
+## Admin is part of the product
+
+Many teams treat admin pages as something to add later. That works until the first customer pays, hits a bug, and needs help. At that point, an admin dashboard becomes production infrastructure.
+
+For an AI SaaS, the first admin release should focus on support workflows, not vanity metrics.
+
+## User lookup
+
+Support needs to find users by name, email, and id. The user detail view should show enough context to answer basic questions:
+
+- Current credits
+- Current plan key
+- Account role
+- Signup date
+- Recent profile changes
+
+This does not need to be beautiful. It needs to be accurate.
+
+## Credit adjustments
+
+Manual credit changes should always write ledger entries. A balance-only edit is fast, but it creates an accounting gap that future support tickets cannot explain.
+
+A good credit adjustment form asks for:
+
+- Amount
+- Reason
+- Target user
+- Operator identity when available
+
+The reason field matters. It turns a silent number change into an operational record.
+
+## Subscription markers
+
+Subscription state can be complex. Early admin tools may only expose a simple plan marker, but the UI should make its limitations clear.
+
+Changing a plan label is not the same as migrating a Stripe subscription. If your admin screen only updates local state, name it honestly and avoid implying that billing has changed.
+
+## Build for repeated use
+
+Admin pages are work surfaces. Dense tables, stable filters, clear empty states, and predictable pagination matter more than dramatic visuals.
+
+The goal is not to impress a visitor. The goal is to let an operator solve the customer problem without touching production SQL.

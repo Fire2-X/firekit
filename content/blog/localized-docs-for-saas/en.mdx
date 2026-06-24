@@ -1,0 +1,55 @@
+import { BlogLayout } from "@/features/blog/components/blog-layout";
+
+export const blog = {
+  author: { name: "StartKit Team", src: "/avatar.jpeg" },
+  date: "2026-05-23",
+  title: "Why Localized Docs Help SaaS Starters Sell",
+  description:
+    "How English and Chinese documentation, SEO metadata, and route strategy make a reusable SaaS starter easier to adopt.",
+  image: "/blog-assets/localized-docs-for-saas/cover.svg",
+};
+
+export const metadata = {
+  title: blog.title,
+  description: blog.description,
+  openGraph: {
+    images: [blog.image],
+  },
+};
+
+export default (props) => <BlogLayout blog={blog} {...props} />;
+
+## Documentation is part of conversion
+
+A starter kit is not only code. Buyers also evaluate whether they can understand it, customize it, and explain it to their team.
+
+Good documentation reduces the perceived risk of adoption. Localized documentation reduces that risk for more people.
+
+## Keep routes predictable
+
+Locale routing should be easy to remember. A default-locale route such as `/docs` feels natural, while `/zh/docs` gives Chinese readers a clear localized entry point.
+
+The route strategy should be consistent across marketing pages, docs, blog posts, and legal pages.
+
+## Translate product copy, not just navigation
+
+Navigation labels are the easiest part. The harder and more valuable work is translating product explanations:
+
+- Why this starter exists
+- What problems it solves
+- How billing and credits work
+- What needs to be configured before launch
+
+Users can feel when only the menu was translated.
+
+## SEO metadata needs both locales
+
+Localized pages should have localized titles and descriptions. This improves search snippets and avoids awkward mixed-language previews when links are shared.
+
+If you add a new page, update the page copy and SEO copy together. Otherwise the product starts to feel unfinished in one language.
+
+## Docs should match the code
+
+The best docs are accurate. If the repository moves blog content from `app` to `content`, the docs should say that. If authentication is Google-only, the docs should not imply passwords exist.
+
+For a reusable starter, truthful documentation is a feature.

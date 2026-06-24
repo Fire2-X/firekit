@@ -1,0 +1,511 @@
+{
+  "common": {
+    "brand": {
+      "name": "STARTKIT",
+      "tagline": "StartKit Labs",
+      "copyright": "Copyright © 2026 StartKit Labs",
+      "allRightsReserved": "All rights reserved"
+    },
+    "actions": {
+      "signIn": "Sign in",
+      "signUp": "Sign Up",
+      "signOut": "Sign Out",
+      "getStarted": "Get Started",
+      "startFree": "Start Free",
+      "startTrial": "Start Trial",
+      "contactSales": "Contact Sales",
+      "learnMore": "Learn More",
+      "viewAll": "View All",
+      "submit": "Submit",
+      "cancel": "Cancel",
+      "save": "Save",
+      "delete": "Delete",
+      "edit": "Edit",
+      "update": "Update",
+      "continue": "Continue",
+      "back": "Back",
+      "next": "Next"
+    },
+    "status": {
+      "loading": "Loading...",
+      "verified": "Verified",
+      "pending": "Pending",
+      "active": "Active",
+      "inactive": "Inactive"
+    }
+  },
+  "navigation": {
+    "main": {
+      "pricing": "Pricing",
+      "blog": "Blog",
+      "docs": "Docs",
+      "dashboard": "Dashboard",
+      "credits": "Credits",
+      "settings": "Settings",
+      "tools": "Tools"
+    },
+    "footer": {
+      "legal": {
+        "terms": "Terms of Service",
+        "privacy": "Privacy Policy",
+        "cookies": "Cookie Policy",
+        "refund": "Refund Policy"
+      },
+      "social": {
+        "twitter": "Twitter",
+        "linkedin": "LinkedIn",
+        "discord": "Discord"
+      }
+    }
+  },
+  "hero": {
+    "badge": "⚡ A Sass Starter Kit Base Next.js",
+    "title": "Production-Ready Next.js\nSaaS Starter Kit",
+    "description": "A low-barrier SaaS starter for anyone to use. StartKit gives you auth, billing, credits, admin tools, and AI features so you can build and launch faster.",
+    "cta": {
+      "primary": "View Docs",
+      "secondary": "Get Code"
+    }
+  },
+  "features": {
+    "title": "A SaaS Foundation Built for AI Shipping",
+    "subtitle": "StartKit keeps the production basics in place so you can focus your AI coding sessions on product behavior, not boilerplate.",
+    "items": {
+      "aiOptimized": {
+        "title": "AI-Readable Codebase",
+        "description": "Clear feature boundaries, typed modules, and focused files make AI-assisted changes easier to inspect and maintain."
+      },
+      "zeroPipeline": {
+        "title": "Launch Pipeline Included",
+        "description": "Auth, billing, database, credits, docs, and deployment wiring are already connected for a real SaaS workflow."
+      },
+      "nonTechnical": {
+        "title": "Founder-Friendly Setup",
+        "description": "Use the starter as a guided base: describe the product, adjust the screens, and keep the critical flows intact."
+      },
+      "productionGrade": {
+        "title": "Production-Careful Defaults",
+        "description": "Session cookies, Stripe webhooks, credit ledgers, admin tools, and localized pages are designed to stay consistent."
+      }
+    }
+  },
+  "pricing": {
+    "title": "Pricing",
+    "subtitle": "Choose a Basic or Pro subscription for your AI SaaS workflow.",
+    "description": "Monthly and yearly plans with Stripe billing, credits, and admin-ready subscription tracking.",
+    "plans": {
+      "free": {
+        "name": "Free",
+        "description": "Essential features to start your AI SaaS workflow.",
+        "price": "$0",
+        "features": [
+          "2,000 registration credits",
+          "Google authentication and protected app pages",
+          "Full and summary generations",
+          "Marketing pages, blog, docs, and legal pages"
+        ]
+      },
+      "basic": {
+        "name": "Basic",
+        "description": "For solo builders validating a focused AI SaaS product.",
+        "features": [
+          "Google authentication and protected app pages",
+          "Stripe subscriptions and webhook accounting",
+          "Credit ledger with refund-safe workflows",
+          "Marketing pages, blog, docs, and legal pages"
+        ]
+      },
+      "pro": {
+        "name": "Pro",
+        "description": "For teams scaling paid AI workflows and operations.",
+        "features": [
+          "Everything in Basic",
+          "Higher monthly credit allowance",
+          "Admin tools for users, credits, and subscriptions",
+          "Production-ready billing and subscription schedules"
+        ]
+      }
+    },
+    "billing": {
+      "monthly": "Monthly",
+      "yearly": "Yearly",
+      "yearlySavings": "Save 50%",
+      "toggleLabel": "Billing cycle",
+      "perMonth": "/mo",
+      "perYear": "/yr",
+      "recommended": "Recommended",
+      "yearlyNote": "Billed yearly",
+      "credits": "{credits} credits",
+      "priceUnavailable": "Unavailable",
+      "billedAnnuallyAt": "Billed annually at {price}"
+    },
+    "cta": {
+      "free": "Free",
+      "currentPlan": "Current Plan",
+      "basic_monthly": "Choose Basic Monthly",
+      "basic_yearly": "Choose Basic Yearly",
+      "pro_monthly": "Choose Pro Monthly",
+      "pro_yearly": "Choose Pro Yearly",
+      "priceUnavailable": "Pricing unavailable"
+    }
+  },
+  "cta": {
+    "title": "Ready to Ship Your AI SaaS?",
+    "description": "Join hundreds of developers who launched their SaaS products with StartKit and Vibe Coding.",
+    "button": "Get Code"
+  },
+  "auth": {
+    "login": {
+      "title": "Sign in to your account",
+      "googleOnlyDescription": "Use your Google account to continue.",
+      "agreementFooter": "By continuing, you agree to the <privacy>Privacy Policy</privacy> and <terms>Terms of Service</terms>",
+      "signInButton": "Sign in",
+      "signingIn": "Signing in...",
+      "errors": {
+        "googleLoginFailed": "Google login failed. Please try again."
+      }
+    },
+    "social": {
+      "googleSignIn": "Continue with Google",
+      "or": "Or continue with"
+    },
+    "turnstile": {
+      "checking": "Checking sign-in risk...",
+      "failed": "Security verification failed. Please refresh and try again."
+    }
+  },
+  "Admin": {
+    "sidebar": {
+      "title": "Admin Panel",
+      "subtitle": "System Management",
+      "dashboard": "Dashboard",
+      "users": "User Management",
+      "subscriptions": "Subscriptions",
+      "credits": "Credits Management",
+      "backToHome": "Back to Home"
+    },
+    "header": {
+      "welcome": "Welcome",
+      "adminBadge": "Admin"
+    },
+    "dashboard": {
+      "title": "Admin Dashboard",
+      "totalUsers": "Total Users",
+      "activeUsers": "Active Users",
+      "totalRevenue": "Total Revenue",
+      "totalPayments": "Total Payments",
+      "creditsUsed": "Credits Used",
+      "recentUsers": "Recent Users",
+      "recentPayments": "Recent Payments",
+      "credits": "Credits",
+      "viewAllUsers": "View All Users",
+      "viewAllPayments": "View All Payments",
+      "unknownUser": "Unknown User"
+    },
+    "users": {
+      "title": "User Management",
+      "searchPlaceholder": "Search by name or email...",
+      "searchAction": "Search",
+      "clearSearch": "Clear",
+      "totalUsers": "{count} users",
+      "matchingUsers": "{count} matching users for \"{query}\"",
+      "pageSummary": "Showing {from}-{to} of {total}",
+      "emptyState": "No users found yet",
+      "emptySearchState": "No users match this search",
+      "user": "User",
+      "role": "Role",
+      "credits": "Credits",
+      "status": "Status",
+      "joined": "Joined",
+      "actions": "Actions",
+      "admin": "Admin",
+      "banned": "Banned",
+      "active": "Active",
+      "unverified": "Unverified",
+      "edit": "Edit",
+      "ban": "Ban",
+      "unban": "Unban",
+      "viewDetails": "View Details",
+      "enterCredits": "Enter new credit amount",
+      "banReason": "Ban Reason",
+      "banExpires": "Ban Expires",
+      "userDetails": "User Details",
+      "name": "Name",
+      "email": "Email",
+      "lastActive": "Last Active",
+      "close": "Close",
+      "roleUpdated": "Role updated successfully",
+      "roleUpdateFailed": "Failed to update role",
+      "userBanned": "User has been banned",
+      "userUnbanned": "User has been unbanned",
+      "banFailed": "Failed to ban/unban user",
+      "creditsUpdated": "Credits updated successfully",
+      "creditsUpdateFailed": "Failed to update credits",
+      "subscription": "Subscription",
+      "manage": "Manage",
+      "adjust": "Adjust",
+      "adjustCredits": "Adjust Credits",
+      "currentCredits": "Current Credits",
+      "adjustment": "Adjustment",
+      "newBalance": "New Balance",
+      "reason": "Reason",
+      "manualAdjustment": "Manual Adjustment",
+      "refund": "Refund",
+      "bonus": "Bonus",
+      "compensation": "Compensation",
+      "cancel": "Cancel",
+      "addCredits": "Add Credits",
+      "deductCredits": "Deduct Credits",
+      "manageSubscription": "Manage Subscription",
+      "currentPlan": "Current Plan",
+      "selectPlan": "Select Plan",
+      "updateSubscription": "Update Subscription",
+      "subscriptionUpdated": "Subscription updated successfully",
+      "subscriptionUpdateFailed": "Failed to update subscription",
+      "pagination": {
+        "previous": "Previous",
+        "next": "Next",
+        "page": "Page {current} of {total}"
+      }
+    },
+    "subscriptions": {
+      "title": "Subscription Management",
+      "totalSubscriptions": "Total Subscriptions",
+      "activeSubscriptions": "Active Subscriptions",
+      "canceledSubscriptions": "Canceled",
+      "expiredSubscriptions": "Expired",
+      "searchPlaceholder": "Search user, plan...",
+      "allStatus": "All Status",
+      "active": "Active",
+      "canceled": "Canceled",
+      "expired": "Expired",
+      "trial": "Trial",
+      "user": "User",
+      "plan": "Plan",
+      "status": "Status",
+      "expiryDate": "Expiry Date",
+      "createdAt": "Created At",
+      "daysRemaining": "{days} days remaining",
+      "unknownUser": "Unknown User",
+      "noSubscriptions": "No subscriptions found",
+      "pagination": {
+        "previous": "Previous",
+        "next": "Next",
+        "page": "Page {current} of {total}"
+      }
+    },
+    "credits": {
+      "title": "Credits Management",
+      "totalIssued": "Total Issued",
+      "totalUsed": "Total Used",
+      "totalTransactions": "Total Transactions",
+      "avgUsage": "Avg Usage",
+      "searchPlaceholder": "Search user, reason...",
+      "allTypes": "All Types",
+      "earned": "Earned",
+      "spent": "Spent",
+      "user": "User",
+      "change": "Change",
+      "reason": "Reason",
+      "balance": "Balance",
+      "date": "Time",
+      "subscriptionCycle": "Subscription Cycle",
+      "subscriptionSchedule": "Subscription Installment",
+      "chatUsage": "Chat Usage",
+      "adjustment": "Manual Adjustment",
+      "unknownUser": "Unknown User",
+      "noTransactions": "No transactions found",
+      "topUsers": "Top Users",
+      "pagination": {
+        "previous": "Previous",
+        "next": "Next",
+        "page": "Page {current} of {total}"
+      }
+    }
+  },
+  "credits": {
+    "title": "Credits Management",
+    "subtitle": "Manage your credits and view usage history",
+    "balance": {
+      "title": "Current Balance",
+      "description": "Available credits for AI operations"
+    },
+    "purchase": {
+      "title": "Subscription plans",
+      "description": "Choose a subscription plan on the pricing page to refresh your credits.",
+      "cta": "View pricing"
+    },
+    "statistics": {
+      "title": "Usage Statistics",
+      "thisMonth": "This Month",
+      "totalPurchased": "Total Purchased",
+      "totalUsed": "Total Used"
+    },
+    "history": {
+      "title": "Transaction History",
+      "noRecords": "No transaction history yet",
+      "loadMore": "Load More",
+      "columns": {
+        "time": "Time",
+        "type": "Type",
+        "description": "Description",
+        "amount": "Amount",
+        "balance": "Balance"
+      },
+      "types": {
+        "purchase": "Purchase",
+        "subscription": "Subscription",
+        "usage": "Usage",
+        "refund": "Refund",
+        "adjustment": "Adjustment",
+        "expired": "Expired",
+        "bonus": "Bonus",
+        "other": "Other"
+      },
+      "reasons": {
+        "daily_grant": "Daily Login Credits",
+        "purchase": "Credit Purchase",
+        "subscription_cycle": "Subscription Credits",
+        "subscription_schedule": "Subscription Installment Credits",
+        "refund": "Refund Credits",
+        "adjustment": "System Adjustment",
+        "admin_adjustment": "Admin Adjustment",
+        "registration_bonus": "New User Welcome Bonus",
+        "welcome_bonus": "Welcome Bonus",
+        "referral_bonus": "Referral Bonus",
+        "credit_adjustment": "Credit Usage",
+        "credit_expired": "Expired Credits",
+        "ai_generation": "AI Generation",
+        "ai_generation_refund": "AI Generation Refund"
+      }
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Manage your profile, billing, and security from one place.",
+    "adminRequired": "Administrator access is required.",
+    "sections": {
+      "profile": {
+        "title": "Profile",
+        "description": "Update the name shown across your workspace.",
+        "nameLabel": "Display name",
+        "namePlaceholder": "Enter your name",
+        "emailLabel": "Email address",
+        "save": "Save changes",
+        "editName": "Edit display name",
+        "saveName": "Save display name",
+        "cancelNameEdit": "Cancel display name edit",
+        "saving": "Saving...",
+        "saveSuccess": "Profile updated successfully.",
+        "saveError": "Failed to update profile.",
+        "validation": "Name must be at least 2 characters."
+      },
+      "billing": {
+        "title": "Billing & Credits",
+        "description": "See your current plan and jump into credits or pricing.",
+        "currentPlan": "Current plan",
+        "currentFeatures": "Current features",
+        "creditsBalance": "Credits balance",
+        "renewal": "Next renewal",
+        "noRenewal": "No active subscription",
+        "manageCredits": "Manage credits",
+        "viewPricing": "View pricing"
+      },
+      "credits": {
+        "title": "Credits",
+        "monthlyAllowance": "Monthly allowance"
+      },
+      "security": {
+        "title": "Security",
+        "description": "Review account status and sign out safely.",
+        "emailStatus": "Email status",
+        "accountId": "Account ID",
+        "memberSince": "Member since",
+        "signOut": "Sign out"
+      }
+    }
+  },
+  "blog": {
+    "title": "Blog",
+    "subtitle": "Latest insights and updates from our team",
+    "readMore": "Read More",
+    "minRead": "min read"
+  },
+  "errors": {
+    "404": {
+      "title": "404 - Page Not Found",
+      "message": "The page you are looking for doesn't exist.",
+      "backHome": "Go to Homepage"
+    },
+    "500": {
+      "title": "Something Went Wrong",
+      "message": "We're experiencing technical difficulties. Please try again later.",
+      "backHome": "Back to Home"
+    },
+    "general": {
+      "title": "An Error Occurred",
+      "message": "Something unexpected happened. Please try again.",
+      "tryAgain": "Try Again"
+    }
+  },
+  "footer": {
+    "tagline": "Transform your SaaS ideas into reality with the power of AI.",
+    "product": {
+      "title": "Product",
+      "features": "Features",
+      "pricing": "Pricing",
+      "documentation": "Documentation"
+    },
+    "company": {
+      "title": "Company",
+      "about": "About",
+      "blog": "Blog"
+    },
+    "legal": {
+      "title": "Legal",
+      "privacy": "Privacy",
+      "terms": "Terms",
+      "cookies": "Cookies"
+    },
+    "social": {
+      "title": "Social",
+      "twitter": "Twitter",
+      "linkedin": "LinkedIn",
+      "discord": "Discord"
+    }
+  },
+  "feedback": {
+    "contact": {
+      "title": "Contact us",
+      "discord": "Open Discord community",
+      "email": "Email support",
+      "form": "Open feedback form"
+    },
+    "form": {
+      "title": "Feedback",
+      "description": "Help us shape the future of the platform. Share your thoughts, report issues, or suggest features.",
+      "type": "Type",
+      "types": {
+        "suggestion": "Suggestion",
+        "issue": "Issue report"
+      },
+      "descriptionLabel": "Description",
+      "descriptionPlaceholder": "Tell us more about your experience",
+      "email": "Email address",
+      "emailPlaceholder": "Please enter your email address",
+      "attachments": "Attachments",
+      "upload": "Drop images here or click to upload",
+      "removeAttachment": "Remove attachment",
+      "cancel": "Cancel",
+      "submit": "Submit feedback",
+      "submitting": "Submitting...",
+      "success": "Feedback sent. Thank you.",
+      "errors": {
+        "imageOnly": "Only image files are supported.",
+        "maxImages": "You can upload up to 5 images.",
+        "submit": "Failed to send feedback. Please try again."
+      },
+      "previewAttachment": "Preview image"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1780299868665,
+      "tag": "0000_free_hairball",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1780310463624,
+      "tag": "0001_chemical_amazoness",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1780361913397,
+      "tag": "0002_short_the_santerians",
+      "breakpoints": true
+    }
+  ]
+}

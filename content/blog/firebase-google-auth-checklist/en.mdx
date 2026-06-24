@@ -1,0 +1,67 @@
+import { BlogLayout } from "@/features/blog/components/blog-layout";
+
+export const blog = {
+  author: { name: "StartKit Team", src: "/avatar.jpeg" },
+  date: "2026-05-26",
+  title: "Firebase Google Auth Checklist for AI SaaS",
+  description:
+    "A practical checklist for configuring Firebase Google sign-in, server sessions, and protected routes in a production AI SaaS starter.",
+  image: "/blog-assets/firebase-google-auth-checklist/cover.svg",
+};
+
+export const metadata = {
+  title: blog.title,
+  description: blog.description,
+  openGraph: {
+    images: [blog.image],
+  },
+};
+
+export default (props) => <BlogLayout blog={blog} {...props} />;
+
+## Start with one login path
+
+For an AI SaaS starter, authentication should feel boring in the best possible way. Users click one button, sign in with Google, and land inside the product. The fewer branches you support at launch, the easier it is to reason about sessions, onboarding, and support.
+
+Google-only Firebase Auth is a strong default because it removes password reset flows, email verification edge cases, and most account recovery copy from the first release.
+
+## Configure the public Firebase app
+
+The browser SDK needs the web app configuration from Firebase Console:
+
+- `NEXT_PUBLIC_FIREBASE_API_KEY`
+- `NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN`
+- `NEXT_PUBLIC_FIREBASE_PROJECT_ID`
+- `NEXT_PUBLIC_FIREBASE_APP_ID`
+
+These values are public identifiers, not server secrets. They still need to be correct for the selected Firebase project, and the authorized domains in Firebase must include your local and production domains.
+
+## Configure server sessions
+
+The browser login is only half of the system. A production app should exchange the Firebase ID token for an HttpOnly session cookie so server routes and Server Components can trust the current user without exposing credentials to client code.
+
+That means the server also needs:
+
+- `FIREBASE_PROJECT_ID`
+- `FIREBASE_CLIENT_EMAIL`
+- `FIREBASE_PRIVATE_KEY`
+
+Keep these values out of client bundles and out of public logs.
+
+## Sync the local user once
+
+After Firebase proves the identity, your app still needs a local user row. This is where you attach product-specific state: credits, role, billing plan, and registration bonus.
+
+The important invariant is simple: the local user id should match the Firebase uid. That keeps credits, subscriptions, and admin tools tied to the same identity across the whole product.
+
+## Test protected routes
+
+Before launch, manually test these flows:
+
+- Logged-out user opens `/dashboard`
+- User signs in from the modal
+- Session persists after refresh
+- Logout clears the server cookie
+- Admin-only pages reject non-admin users
+
+Auth bugs are expensive because they affect every paid workflow. Treat this checklist as release-blocking, not optional polish.

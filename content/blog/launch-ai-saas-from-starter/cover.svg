@@ -1,0 +1,50 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#061826"/>
+      <stop offset="0.52" stop-color="#0F2742"/>
+      <stop offset="1" stop-color="#101827"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="234" y1="170" x2="1358" y2="734" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8FAFC"/>
+      <stop offset="1" stop-color="#DCEAFE"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="412" y1="260" x2="1180" y2="620" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2DD4BF"/>
+      <stop offset="0.52" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#818CF8"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="30" stdDeviation="35" flood-color="#020617" flood-opacity="0.38"/>
+    </filter>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feBlend in="SourceGraphic" in2="blur" mode="screen"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <circle cx="1320" cy="128" r="220" fill="#22D3EE" opacity="0.18"/>
+  <circle cx="236" cy="754" r="260" fill="#818CF8" opacity="0.16"/>
+  <path d="M120 252C310 110 498 126 684 250C850 360 1014 382 1186 292C1324 220 1430 218 1548 276" stroke="#67E8F9" stroke-width="3" opacity="0.26"/>
+  <g filter="url(#shadow)">
+    <rect x="214" y="158" width="1172" height="618" rx="34" fill="url(#panel)"/>
+    <rect x="214" y="158" width="1172" height="78" rx="34" fill="#0F172A"/>
+    <circle cx="262" cy="198" r="11" fill="#F87171"/>
+    <circle cx="300" cy="198" r="11" fill="#FBBF24"/>
+    <circle cx="338" cy="198" r="11" fill="#34D399"/>
+  </g>
+  <rect x="278" y="292" width="300" height="352" rx="24" fill="#FFFFFF"/>
+  <rect x="618" y="292" width="300" height="352" rx="24" fill="#FFFFFF"/>
+  <rect x="958" y="292" width="300" height="352" rx="24" fill="#FFFFFF"/>
+  <path d="M578 468H618M918 468H958" stroke="#38BDF8" stroke-width="10" stroke-linecap="round"/>
+  <path d="M304 336H426M304 376H520M304 416H486" stroke="#CBD5E1" stroke-width="18" stroke-linecap="round"/>
+  <rect x="304" y="504" width="224" height="64" rx="18" fill="#0F172A"/>
+  <path d="M650 356H886M650 404H820M650 524H886M650 572H778" stroke="#CBD5E1" stroke-width="18" stroke-linecap="round"/>
+  <path d="M692 468C720 426 764 426 792 468C820 510 864 510 892 468" stroke="url(#accent)" stroke-width="16" stroke-linecap="round" filter="url(#glow)"/>
+  <rect x="1000" y="342" width="214" height="44" rx="14" fill="#DCFCE7"/>
+  <rect x="1000" y="414" width="168" height="44" rx="14" fill="#DBEAFE"/>
+  <rect x="1000" y="486" width="224" height="44" rx="14" fill="#EDE9FE"/>
+  <rect x="1000" y="558" width="142" height="44" rx="14" fill="#CCFBF1"/>
+  <path d="M800 714C888 654 1026 656 1136 708" stroke="#2DD4BF" stroke-width="8" stroke-linecap="round" opacity="0.55"/>
+  <text x="278" y="718" fill="#E0F2FE" font-family="Inter, Arial, sans-serif" font-size="52" font-weight="800">AI SaaS launch system</text>
+</svg>

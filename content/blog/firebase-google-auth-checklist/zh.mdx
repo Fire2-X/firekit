@@ -1,0 +1,67 @@
+import { BlogLayout } from "@/features/blog/components/blog-layout";
+
+export const blog = {
+  author: { name: "StartKit Team", src: "/avatar.jpeg" },
+  date: "2026-05-26",
+  title: "AI SaaS 的 Firebase Google 登录检查清单",
+  description:
+    "一份面向生产环境的 Firebase Google 登录、服务端 Session 和受保护路由配置清单。",
+  image: "/blog-assets/firebase-google-auth-checklist/cover.svg",
+};
+
+export const metadata = {
+  title: blog.title,
+  description: blog.description,
+  openGraph: {
+    images: [blog.image],
+  },
+};
+
+export default (props) => <BlogLayout blog={blog} {...props} />;
+
+## 先统一登录路径
+
+AI SaaS 的登录体验应该足够简单。用户点击一个按钮，用 Google 登录，然后进入产品。早期支持的登录分支越少，Session、注册奖励、客服排查和权限控制就越容易维护。
+
+Google-only Firebase Auth 是一个很稳的默认选择，因为它可以暂时避开密码重置、邮箱验证、账号找回等复杂流程。
+
+## 配置 Firebase Web App
+
+浏览器端 Firebase SDK 需要 Firebase Console 里的 Web App 配置：
+
+- `NEXT_PUBLIC_FIREBASE_API_KEY`
+- `NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN`
+- `NEXT_PUBLIC_FIREBASE_PROJECT_ID`
+- `NEXT_PUBLIC_FIREBASE_APP_ID`
+
+这些是公开配置，不是服务端密钥。但它们必须属于同一个 Firebase 项目，并且 Firebase Authorized domains 里要包含本地和生产域名。
+
+## 配置服务端 Session
+
+浏览器登录只是第一步。生产应用应该把 Firebase ID token 交换成 HttpOnly session cookie，这样 Server Components 和 API routes 才能可靠识别当前用户，同时避免把凭证暴露给客户端代码。
+
+服务端还需要：
+
+- `FIREBASE_PROJECT_ID`
+- `FIREBASE_CLIENT_EMAIL`
+- `FIREBASE_PRIVATE_KEY`
+
+这些值不能进入客户端 bundle，也不要出现在公开日志里。
+
+## 同步本地用户
+
+Firebase 负责证明身份，产品自己的数据库负责记录业务状态。登录后需要同步本地用户，用来承载 credits、role、billing plan 和注册奖励。
+
+核心约束很简单：本地 `user.id` 应该等于 Firebase uid。这样 credits、订阅和后台管理都能围绕同一个身份运转。
+
+## 测试受保护路由
+
+上线前至少手动验证：
+
+- 未登录用户访问 `/dashboard`
+- 用户从弹窗完成登录
+- 刷新后 Session 仍然有效
+- 退出登录会清理服务端 cookie
+- 非管理员不能访问后台页面
+
+Auth 的问题会影响所有付费流程。它不是 UI 细节，而是发布前必须确认的基础能力。

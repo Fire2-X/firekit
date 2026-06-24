@@ -1,0 +1,511 @@
+{
+  "common": {
+    "brand": {
+      "name": "STARTKIT",
+      "tagline": "StartKit Labs",
+      "copyright": "版权所有 © 2026 StartKit Labs",
+      "allRightsReserved": "保留所有权利"
+    },
+    "actions": {
+      "signIn": "登录",
+      "signUp": "注册",
+      "signOut": "退出登录",
+      "getStarted": "开始使用",
+      "startFree": "免费开始",
+      "startTrial": "开始试用",
+      "contactSales": "联系销售",
+      "learnMore": "了解更多",
+      "viewAll": "查看全部",
+      "submit": "提交",
+      "cancel": "取消",
+      "save": "保存",
+      "delete": "删除",
+      "edit": "编辑",
+      "update": "更新",
+      "continue": "继续",
+      "back": "返回",
+      "next": "下一步"
+    },
+    "status": {
+      "loading": "加载中...",
+      "verified": "已验证",
+      "pending": "待处理",
+      "active": "已激活",
+      "inactive": "未激活"
+    }
+  },
+  "navigation": {
+    "main": {
+      "pricing": "定价",
+      "blog": "博客",
+      "docs": "文档",
+      "dashboard": "仪表盘",
+      "credits": "积分管理",
+      "settings": "设置",
+      "tools": "AI 工具"
+    },
+    "footer": {
+      "legal": {
+        "terms": "服务条款",
+        "privacy": "隐私政策",
+        "cookies": "Cookie 政策",
+        "refund": "退款政策"
+      },
+      "social": {
+        "twitter": "Twitter",
+        "linkedin": "领英",
+        "discord": "Discord"
+      }
+    }
+  },
+  "hero": {
+    "badge": "⚡ 基于Next.js 的 SaaS 开发套件",
+    "title": "生产级 Next.js SaaS Starter Kit",
+    "description": "低门槛、任何人都能上手的 SaaS 启动套件。StartKit 内置认证、支付、积分、后台管理和 AI 功能，帮你更快构建并上线产品。",
+    "cta": {
+      "primary": "马上开始",
+      "secondary": "查看文档"
+    }
+  },
+  "features": {
+    "title": "为 AI 交付而生的 SaaS 基础",
+    "subtitle": "StartKit 先把生产基础打牢，让你的 AI 编码时间集中在产品行为上，而不是重复搭建样板代码。",
+    "items": {
+      "aiOptimized": {
+        "title": "AI 易读的代码结构",
+        "description": "清晰的 feature 边界、类型化模块和聚焦文件，让 AI 辅助修改更容易检查和维护。"
+      },
+      "zeroPipeline": {
+        "title": "内置上线流程",
+        "description": "认证、计费、数据库、积分、文档和部署配置已经串联，适合真实 SaaS 工作流。"
+      },
+      "nonTechnical": {
+        "title": "适合创始人推进",
+        "description": "把 starter 当作有引导的产品底座：描述产品、调整页面，并保留关键业务链路。"
+      },
+      "productionGrade": {
+        "title": "面向生产的默认设计",
+        "description": "Session Cookie、Stripe Webhook、积分流水、后台工具和多语言页面都按一致性设计。"
+      }
+    }
+  },
+  "pricing": {
+    "title": "定价",
+    "subtitle": "选择 Basic 或 Pro 订阅方案，支持你的 AI SaaS 工作流。",
+    "description": "按月和按年订阅，内置 Stripe 计费、积分和后台订阅管理。",
+    "plans": {
+      "free": {
+        "name": "Free",
+        "description": "开始使用 AI SaaS 工作流所需的基础能力。",
+        "price": "$0",
+        "features": [
+          "注册赠送 2,000 积分",
+          "Google 登录和受保护应用页面",
+          "完整和摘要生成",
+          "营销页、博客、文档和法律页面"
+        ]
+      },
+      "basic": {
+        "name": "Basic",
+        "description": "适合独立开发者验证聚焦的 AI SaaS 产品。",
+        "features": [
+          "Google 登录和受保护应用页面",
+          "Stripe 订阅和 Webhook 入账",
+          "带审计流水的积分系统",
+          "营销页、博客、文档和法律页面"
+        ]
+      },
+      "pro": {
+        "name": "Pro",
+        "description": "适合团队扩展付费 AI 工作流和运营能力。",
+        "features": [
+          "包含 Basic 的全部能力",
+          "更高的月度积分额度",
+          "用户、积分和订阅后台管理",
+          "生产可用的计费和订阅发放计划"
+        ]
+      }
+    },
+    "billing": {
+      "monthly": "月付",
+      "yearly": "年付",
+      "yearlySavings": "省 50%",
+      "toggleLabel": "计费周期",
+      "perMonth": "/月",
+      "perYear": "/年",
+      "recommended": "推荐",
+      "yearlyNote": "按年计费",
+      "credits": "{credits} 积分",
+      "priceUnavailable": "不可用",
+      "billedAnnuallyAt": "每年按 {price} 收费"
+    },
+    "cta": {
+      "free": "免费",
+      "currentPlan": "当前套餐",
+      "basic_monthly": "选择 Basic 月付",
+      "basic_yearly": "选择 Basic 年付",
+      "pro_monthly": "选择 Pro 月付",
+      "pro_yearly": "选择 Pro 年付",
+      "priceUnavailable": "价格不可用"
+    }
+  },
+  "cta": {
+    "title": "准备好交付您的 AI SaaS 产品了吗？",
+    "description": "通过 StartKit 快速发布了自己的 SaaS 产品。",
+    "button": "获取代码"
+  },
+  "auth": {
+    "login": {
+      "title": "登录您的账户",
+      "googleOnlyDescription": "使用您的 Google 账户继续。",
+      "agreementFooter": "继续即表示您同意 <privacy>隐私协议</privacy> 和 <terms>用户条款</terms>",
+      "signInButton": "登录",
+      "signingIn": "登录中...",
+      "errors": {
+        "googleLoginFailed": "Google 登录失败，请重试。"
+      }
+    },
+    "social": {
+      "googleSignIn": "使用 Google 继续",
+      "or": "或者继续使用"
+    },
+    "turnstile": {
+      "checking": "正在检查登录风险...",
+      "failed": "安全验证失败，请刷新后重试。"
+    }
+  },
+  "Admin": {
+    "sidebar": {
+      "title": "管理后台",
+      "subtitle": "系统管理",
+      "dashboard": "仪表板",
+      "users": "用户管理",
+      "subscriptions": "订阅管理",
+      "credits": "积分管理",
+      "backToHome": "返回首页"
+    },
+    "header": {
+      "welcome": "欢迎",
+      "adminBadge": "管理员"
+    },
+    "dashboard": {
+      "title": "管理员仪表板",
+      "totalUsers": "总用户数",
+      "activeUsers": "活跃用户",
+      "totalRevenue": "总收入",
+      "totalPayments": "总支付数",
+      "creditsUsed": "已消耗积分",
+      "recentUsers": "最近注册用户",
+      "recentPayments": "最近支付记录",
+      "credits": "积分",
+      "viewAllUsers": "查看所有用户",
+      "viewAllPayments": "查看所有支付",
+      "unknownUser": "未知用户"
+    },
+    "users": {
+      "title": "用户管理",
+      "searchPlaceholder": "搜索用户姓名或邮箱...",
+      "searchAction": "搜索",
+      "clearSearch": "清空",
+      "totalUsers": "共 {count} 个用户",
+      "matchingUsers": "\"{query}\" 匹配到 {count} 个用户",
+      "pageSummary": "显示第 {from}-{to} 条，共 {total} 条",
+      "emptyState": "暂无用户",
+      "emptySearchState": "没有匹配的用户",
+      "user": "用户",
+      "role": "角色",
+      "credits": "积分",
+      "status": "状态",
+      "joined": "加入时间",
+      "actions": "操作",
+      "admin": "管理员",
+      "banned": "已禁用",
+      "active": "活跃",
+      "unverified": "未验证",
+      "edit": "编辑",
+      "ban": "禁用",
+      "unban": "解禁",
+      "viewDetails": "查看详情",
+      "enterCredits": "输入新的积分数量",
+      "banReason": "禁用原因",
+      "banExpires": "禁用到期",
+      "userDetails": "用户详情",
+      "name": "姓名",
+      "email": "邮箱",
+      "lastActive": "最后活跃",
+      "close": "关闭",
+      "roleUpdated": "角色已更新",
+      "roleUpdateFailed": "角色更新失败",
+      "userBanned": "用户已禁用",
+      "userUnbanned": "用户已解禁",
+      "banFailed": "禁用操作失败",
+      "creditsUpdated": "积分已更新",
+      "creditsUpdateFailed": "积分更新失败",
+      "subscription": "订阅",
+      "manage": "管理",
+      "adjust": "调整",
+      "adjustCredits": "调整积分",
+      "currentCredits": "当前积分",
+      "adjustment": "调整值",
+      "newBalance": "新余额",
+      "reason": "原因",
+      "manualAdjustment": "手动调整",
+      "refund": "退款",
+      "bonus": "奖励",
+      "compensation": "补偿",
+      "cancel": "取消",
+      "addCredits": "增加积分",
+      "deductCredits": "扣除积分",
+      "manageSubscription": "管理订阅",
+      "currentPlan": "当前套餐",
+      "selectPlan": "选择套餐",
+      "updateSubscription": "更新订阅",
+      "subscriptionUpdated": "订阅已更新",
+      "subscriptionUpdateFailed": "订阅更新失败",
+      "pagination": {
+        "previous": "上一页",
+        "next": "下一页",
+        "page": "第 {current} / {total} 页"
+      }
+    },
+    "subscriptions": {
+      "title": "订阅管理",
+      "totalSubscriptions": "总订阅数",
+      "activeSubscriptions": "活跃订阅",
+      "canceledSubscriptions": "已取消",
+      "expiredSubscriptions": "已过期",
+      "searchPlaceholder": "搜索用户、套餐...",
+      "allStatus": "所有状态",
+      "active": "活跃",
+      "canceled": "已取消",
+      "expired": "已过期",
+      "trial": "试用中",
+      "user": "用户",
+      "plan": "套餐",
+      "status": "状态",
+      "expiryDate": "到期日期",
+      "createdAt": "创建时间",
+      "daysRemaining": "剩余 {days} 天",
+      "unknownUser": "未知用户",
+      "noSubscriptions": "暂无订阅记录",
+      "pagination": {
+        "previous": "上一页",
+        "next": "下一页",
+        "page": "第 {current} / {total} 页"
+      }
+    },
+    "credits": {
+      "title": "积分管理",
+      "totalIssued": "总发放",
+      "totalUsed": "总消耗",
+      "totalTransactions": "总交易数",
+      "avgUsage": "平均消耗",
+      "searchPlaceholder": "搜索用户、原因...",
+      "allTypes": "所有类型",
+      "earned": "获得",
+      "spent": "消耗",
+      "user": "用户",
+      "change": "变动",
+      "reason": "原因",
+      "balance": "余额",
+      "date": "时间",
+      "subscriptionCycle": "订阅周期",
+      "subscriptionSchedule": "订阅分期",
+      "chatUsage": "对话消耗",
+      "adjustment": "手动调整",
+      "unknownUser": "未知用户",
+      "noTransactions": "暂无交易记录",
+      "topUsers": "积分排行榜",
+      "pagination": {
+        "previous": "上一页",
+        "next": "下一页",
+        "page": "第 {current} / {total} 页"
+      }
+    }
+  },
+  "credits": {
+    "title": "积分管理",
+    "subtitle": "管理您的积分并查看使用记录",
+    "balance": {
+      "title": "当前余额",
+      "description": "可用于 AI 操作的积分"
+    },
+    "purchase": {
+      "title": "订阅方案",
+      "description": "前往定价页选择订阅方案以刷新积分额度。",
+      "cta": "查看定价"
+    },
+    "statistics": {
+      "title": "使用统计",
+      "thisMonth": "本月消耗",
+      "totalPurchased": "累计购买",
+      "totalUsed": "累计使用"
+    },
+    "history": {
+      "title": "交易记录",
+      "noRecords": "暂无交易记录",
+      "loadMore": "加载更多",
+      "columns": {
+        "time": "时间",
+        "type": "类型",
+        "description": "说明",
+        "amount": "数量",
+        "balance": "余额"
+      },
+      "types": {
+        "purchase": "购买",
+        "subscription": "订阅",
+        "usage": "消耗",
+        "refund": "退款",
+        "adjustment": "调整",
+        "expired": "过期",
+        "bonus": "奖励",
+        "other": "其他"
+      },
+      "reasons": {
+        "daily_grant": "每日登录积分",
+        "purchase": "积分购买",
+        "subscription_cycle": "订阅赠送积分",
+        "subscription_schedule": "订阅分期积分",
+        "refund": "退款返还",
+        "adjustment": "系统调整",
+        "admin_adjustment": "管理员调整",
+        "registration_bonus": "新人注册礼包",
+        "welcome_bonus": "欢迎奖励",
+        "referral_bonus": "推荐奖励",
+        "credit_adjustment": "积分消耗",
+        "credit_expired": "积分过期",
+        "ai_generation": "AI 生成",
+        "ai_generation_refund": "AI 生成退款"
+      }
+    }
+  },
+  "settings": {
+    "title": "设置",
+    "subtitle": "在一个地方管理个人资料、账单和账户安全。",
+    "adminRequired": "需要开通管理员权限",
+    "sections": {
+      "profile": {
+        "title": "个人资料",
+        "description": "更新在工作区中展示的名称。",
+        "nameLabel": "显示名称",
+        "namePlaceholder": "输入您的名字",
+        "emailLabel": "邮箱地址",
+        "save": "保存更改",
+        "editName": "编辑显示名称",
+        "saveName": "保存显示名称",
+        "cancelNameEdit": "取消编辑显示名称",
+        "saving": "保存中...",
+        "saveSuccess": "个人资料已更新。",
+        "saveError": "更新个人资料失败。",
+        "validation": "名称至少需要 2 个字符。"
+      },
+      "billing": {
+        "title": "账单与积分",
+        "description": "查看当前方案，并快速进入积分和定价页面。",
+        "currentPlan": "当前方案",
+        "currentFeatures": "当前功能",
+        "creditsBalance": "积分余额",
+        "renewal": "下次续费",
+        "noRenewal": "当前没有激活订阅",
+        "manageCredits": "管理积分",
+        "viewPricing": "查看定价"
+      },
+      "credits": {
+        "title": "积分信息",
+        "monthlyAllowance": "月度配额"
+      },
+      "security": {
+        "title": "安全",
+        "description": "查看账户状态并安全退出登录。",
+        "emailStatus": "邮箱状态",
+        "accountId": "账户 ID",
+        "memberSince": "注册时间",
+        "signOut": "退出登录"
+      }
+    }
+  },
+  "blog": {
+    "title": "博客",
+    "subtitle": "来自我们团队的最新见解与更新",
+    "readMore": "阅读更多",
+    "minRead": "分钟阅读"
+  },
+  "errors": {
+    "404": {
+      "title": "404 - 页面未找到",
+      "message": "您正在寻找的页面不存在。",
+      "backHome": "返回首页"
+    },
+    "500": {
+      "title": "出错了",
+      "message": "我们遇到了一些技术问题，请稍后重试。",
+      "backHome": "返回首页"
+    },
+    "general": {
+      "title": "发生错误",
+      "message": "发生了一些意外情况，请重试。",
+      "tryAgain": "重试"
+    }
+  },
+  "footer": {
+    "tagline": "利用 AI 的力量，将您的 SaaS 创意转化为现实。",
+    "product": {
+      "title": "产品",
+      "features": "功能",
+      "pricing": "定价",
+      "documentation": "文档"
+    },
+    "company": {
+      "title": "公司",
+      "about": "关于我们",
+      "blog": "博客"
+    },
+    "legal": {
+      "title": "法律",
+      "privacy": "隐私政策",
+      "terms": "服务条款",
+      "cookies": "Cookie 政策"
+    },
+    "social": {
+      "title": "社交",
+      "twitter": "Twitter",
+      "linkedin": "领英",
+      "discord": "Discord"
+    }
+  },
+  "feedback": {
+    "contact": {
+      "title": "联系我们",
+      "discord": "打开 Discord 社群",
+      "email": "发送邮件给支持团队",
+      "form": "打开反馈表单"
+    },
+    "form": {
+      "title": "反馈",
+      "description": "帮助我们完善平台。分享想法、反馈问题或提出功能建议。",
+      "type": "类型",
+      "types": {
+        "suggestion": "建议",
+        "issue": "问题反馈"
+      },
+      "descriptionLabel": "描述",
+      "descriptionPlaceholder": "请告诉我们更多使用体验",
+      "email": "邮箱地址",
+      "emailPlaceholder": "请输入您的邮箱地址",
+      "attachments": "附件",
+      "upload": "拖放图片到这里，或点击上传",
+      "removeAttachment": "移除附件",
+      "cancel": "取消",
+      "submit": "提交反馈",
+      "submitting": "提交中...",
+      "success": "反馈已发送，感谢您。",
+      "errors": {
+        "imageOnly": "仅支持图片文件。",
+        "maxImages": "最多可上传 5 张图片。",
+        "submit": "反馈发送失败，请重试。"
+      },
+      "previewAttachment": "预览图片"
+    }
+  }
+}

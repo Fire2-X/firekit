@@ -1,0 +1,69 @@
+import { BlogLayout } from "@/features/blog/components/blog-layout";
+
+export const blog = {
+  author: { name: "StartKit Team", src: "/avatar.jpeg" },
+  date: "2026-05-22",
+  title: "From Starter Kit to Launchable AI SaaS",
+  description:
+    "A practical sequence for turning an AI SaaS starter into a launchable product without breaking auth, billing, or credits.",
+  image: "/blog-assets/launch-ai-saas-from-starter/cover.svg",
+};
+
+export const metadata = {
+  title: blog.title,
+  description: blog.description,
+  openGraph: {
+    images: [blog.image],
+  },
+};
+
+export default (props) => <BlogLayout blog={blog} {...props} />;
+
+## Start by keeping the boring parts boring
+
+The fastest way to ship from a starter is not to rewrite everything. Keep authentication, billing, credits, and admin workflows close to the existing architecture until your product-specific feature is stable.
+
+Customization should start at the edges: copy, pricing, docs, and the core AI workflow.
+
+## Replace the demo workflow first
+
+Your first product milestone should be one real user workflow:
+
+1. User signs in.
+2. User spends credits.
+3. AI work runs.
+4. Result is saved or displayed.
+5. Failure refunds credits when needed.
+
+Once that loop works, the rest of the product has a reliable center.
+
+## Adjust pricing after usage is clear
+
+It is tempting to design pricing before the product is real. For AI apps, wait until you know the cost of one successful generation, the expected retry rate, and how often users come back.
+
+Then tune:
+
+- Subscription credit allowance
+- Subscription allowance
+- Registration bonus
+- Monthly grant schedule
+
+Pricing should reflect actual usage economics, not guesswork.
+
+## Keep the admin panel useful
+
+Before launch, make sure you can answer support questions without deploying new code:
+
+- Who is this user?
+- Did payment complete?
+- Why did credits change?
+- What plan is shown?
+- Did the last generation fail?
+
+If the admin panel cannot answer those questions, production support will fall back to database spelunking.
+
+## Launch with fewer moving pieces
+
+Remove unused pages and modules. A smaller starter-derived app is easier to explain, test, and maintain.
+
+The goal is not to keep every template feature. The goal is to keep the pieces your product actually needs and preserve the invariants that make paid usage safe.

@@ -1,0 +1,55 @@
+import { BlogLayout } from "@/features/blog/components/blog-layout";
+
+export const blog = {
+  author: { name: "StartKit Team", src: "/avatar.jpeg" },
+  date: "2026-05-23",
+  title: "为什么本地化文档能帮助 SaaS Starter 转化",
+  description:
+    "英文和中文文档、SEO 元数据与路由策略，如何让可复用 SaaS starter 更容易被采用。",
+  image: "/blog-assets/localized-docs-for-saas/cover.svg",
+};
+
+export const metadata = {
+  title: blog.title,
+  description: blog.description,
+  openGraph: {
+    images: [blog.image],
+  },
+};
+
+export default (props) => <BlogLayout blog={blog} {...props} />;
+
+## 文档也是转化的一部分
+
+Starter kit 不只是代码。购买者还会判断自己能不能理解它、改造它，并把它解释给团队。
+
+好的文档会降低采用风险。本地化文档会让更多用户感到风险更低。
+
+## 路由要可预测
+
+Locale 路由应该容易记。默认语言使用 `/docs` 很自然，而 `/zh/docs` 给中文用户一个明确入口。
+
+营销页、文档、博客和法律页面的路由策略应该保持一致。
+
+## 翻译产品解释，而不只是导航
+
+导航文案最容易翻译。真正有价值的是产品解释：
+
+- 这个 starter 为什么存在
+- 它解决什么问题
+- billing 和 credits 如何工作
+- 上线前需要配置什么
+
+用户能感受到一个站点是否只翻译了菜单。
+
+## SEO 元数据也要双语
+
+本地化页面应该有本地化标题和描述。这会改善搜索结果展示，也能避免链接分享时出现混合语言摘要。
+
+如果新增页面，应该同时更新页面正文和 SEO 文案。否则某个语言版本会显得不完整。
+
+## 文档必须匹配代码
+
+最好的文档首先是准确的。如果仓库把 blog 内容从 `app` 移到 `content`，文档就应该这样写。如果登录只支持 Google，就不应该暗示存在密码登录。
+
+对于可复用 starter 来说，真实准确的文档就是产品能力。

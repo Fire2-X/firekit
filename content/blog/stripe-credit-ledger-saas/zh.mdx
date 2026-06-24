@@ -1,0 +1,62 @@
+import { BlogLayout } from "@/features/blog/components/blog-layout";
+
+export const blog = {
+  author: { name: "StartKit Team", src: "/avatar.jpeg" },
+  date: "2026-05-25",
+  title: "为 Stripe 驱动的 SaaS 设计积分流水",
+  description:
+    "为什么 AI SaaS 同时需要快速积分余额和可审计流水，尤其是在使用 Stripe 收款时。",
+  image: "/blog-assets/stripe-credit-ledger-saas/cover.svg",
+};
+
+export const metadata = {
+  title: blog.title,
+  description: blog.description,
+  openGraph: {
+    images: [blog.image],
+  },
+};
+
+export default (props) => <BlogLayout blog={blog} {...props} />;
+
+## 积分是产品状态，不只是计费文案
+
+AI 产品通常按用量收费。用户可能订阅套餐、收到注册奖励，或者每月获得固定额度。界面上看起来只是一个数字，但后端需要完整的账务解释。
+
+因此，一个靠谱的 SaaS starter 应该保留两类记录：
+
+- `user.credits` 用于快速读取余额
+- `credit_ledger` 用于审计每一次变动
+
+余额让页面更快，流水解释余额从哪里来、到哪里去。
+
+## Stripe 只告诉你钱动了
+
+Stripe 是支付事实来源。它告诉应用 checkout 成功、订阅续费、退款发生。至于这件事在产品里意味着什么，仍然由你的应用负责。
+
+对于积分产品，通常意味着在一个事务里写入流水并更新余额。如果两者不一致，后台管理和客服排查都会失去可信度。
+
+## 幂等不是可选项
+
+Webhook 可能重试。同一个 Stripe event 可能被你的应用收到多次。Webhook 服务应该记录已处理事件，或者使用稳定的支付标识，避免重复发放积分。
+
+规则很简单：一次付费事件，只能产生一次产品发放。
+
+## Provider 失败要补偿
+
+AI 生成流程常常先扣积分，再调用模型服务。如果模型服务在扣费后失败，用户不应该为失败请求付费。
+
+明确的补偿流程更容易维护：
+
+1. 扣除积分。
+2. 调用 AI provider。
+3. 如果 provider 失败，退回本次扣除。
+4. 每次变动都写入流水。
+
+这比把退款逻辑藏在通用错误处理中更清晰。
+
+## 后台管理应该围绕流水设计
+
+管理员不仅要看到用户余额，还要知道余额为什么是这个数。基于流水的管理操作，可以让手动赠送、修正和退款都有记录可查。
+
+当用户问“我的积分为什么少了”时，答案应该能直接从数据库里看到，而不是靠猜。

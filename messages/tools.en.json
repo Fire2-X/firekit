@@ -1,0 +1,88 @@
+{
+  "sidebar": {
+    "home": "Tools",
+    "xiaohongshu": "Xiaohongshu Copy",
+    "title": "AI Tools",
+    "subtitle": "Creator workspace",
+    "credits": "Credits",
+    "topUp": "Top up"
+  },
+  "home": {
+    "title": "AI Tools",
+    "subtitle": "A focused workspace for creator workflows. Pick a tool, spend credits, and keep generation history.",
+    "xiaohongshu": {
+      "title": "Xiaohongshu Viral Copy",
+      "description": "Generate titles, cover text, body copy, hashtags, and comment prompts for Xiaohongshu creators.",
+      "cta": "Start"
+    }
+  },
+  "xiaohongshu": {
+    "title": "Xiaohongshu Viral Copy",
+    "subtitle": "Each generation costs 20 credits and returns titles, cover text, body copy, hashtags, and a comment prompt.",
+    "form": {
+      "title": "Generation Settings",
+      "subtitle": "Describe the topic, audience, and key points to generate one editable Xiaohongshu post.",
+      "generate": "Generate for {credits} credits",
+      "generating": "Generating..."
+    },
+    "fields": {
+      "topic": "Topic",
+      "audience": "Target audience",
+      "contentType": "Content type",
+      "keyPoints": "Key points",
+      "tone": "Tone",
+      "length": "Body length",
+      "mustInclude": "Must include",
+      "avoid": "Avoid mentioning",
+      "conversionFocused": "Conversion focused",
+      "conversionDescription": "Adds a natural call to action without sounding like a hard sell."
+    },
+    "placeholders": {
+      "topic": "Example: summer commute sunscreen",
+      "audience": "Example: women professionals aged 25-35",
+      "keyPoints": "Add product details, scenarios, pain points, and real experience notes",
+      "mustInclude": "Example: lightweight, no pilling",
+      "avoid": "Example: medical claims, absolute promises"
+    },
+    "contentTypes": {
+      "recommendation": "Recommendation",
+      "review": "Real review",
+      "avoidPitfalls": "Avoid pitfalls",
+      "tutorial": "How-to",
+      "emotional": "Emotional",
+      "collection": "Collection"
+    },
+    "tones": {
+      "friendly": "Friendly",
+      "professional": "Professional",
+      "playful": "Playful",
+      "sharp": "Sharp",
+      "healing": "Gentle"
+    },
+    "lengths": {
+      "short": "Short: 150-250 CN chars",
+      "medium": "Medium: 300-500 CN chars",
+      "long": "Long: 600-800 CN chars"
+    },
+    "result": {
+      "title": "Result",
+      "subtitle": "Successful generations are saved to the history panel.",
+      "empty": "Fill in the form and generate. The result will appear here.",
+      "titles": "Titles",
+      "cover": "Cover text",
+      "body": "Body",
+      "hashtags": "Hashtags",
+      "comment": "Comment prompt",
+      "strategy": "Strategy"
+    },
+    "history": {
+      "title": "Recent History",
+      "subtitle": "Only Xiaohongshu copy generations are shown.",
+      "empty": "No generations yet."
+    },
+    "errors": {
+      "generic": "Generation failed. Please try again later."
+    }
+  }
+}
+

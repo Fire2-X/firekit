@@ -1,0 +1,63 @@
+import { BlogLayout } from "@/features/blog/components/blog-layout";
+
+export const blog = {
+  author: { name: "StartKit Team", src: "/avatar.jpeg" },
+  date: "2026-05-24",
+  title: "第一天就该具备的 SaaS 后台能力",
+  description:
+    "早期 AI SaaS 最需要的运营后台：用户查询、积分调整、订阅标记和安全的人工修正。",
+  image: "/blog-assets/admin-dashboard-operations/cover.svg",
+};
+
+export const metadata = {
+  title: blog.title,
+  description: blog.description,
+  openGraph: {
+    images: [blog.image],
+  },
+};
+
+export default (props) => <BlogLayout blog={blog} {...props} />;
+
+## 后台也是产品的一部分
+
+很多团队会把后台页面放到以后再做。直到第一个客户付费、遇到问题、需要客服介入时，后台就会立刻变成生产基础设施。
+
+对于 AI SaaS，第一版后台应该优先支持客服和运营工作，而不是展示漂亮的数据大屏。
+
+## 用户查询
+
+客服需要按姓名、邮箱和 id 查找用户。用户详情页应该提供足够信息来回答基础问题：
+
+- 当前积分
+- 当前套餐 key
+- 账号角色
+- 注册时间
+- 最近的资料变化
+
+它不一定要华丽，但必须准确。
+
+## 积分调整
+
+人工修改积分必须写入流水。只改余额很快，但会留下账务断层，之后的客服问题无法解释。
+
+一个合格的积分调整表单至少应该包含：
+
+- 数量
+- 原因
+- 目标用户
+- 操作人身份，如果系统能拿到
+
+原因字段很重要。它能把一次静默数字变化变成可追溯的运营记录。
+
+## 订阅标记
+
+订阅状态通常比较复杂。早期后台可能只提供简单的套餐标记修改，但界面应该清楚表达它的限制。
+
+修改本地 plan label 不等于迁移 Stripe subscription。如果后台只改本地状态，就应该诚实命名，避免让运营误以为账单也变了。
+
+## 为重复使用设计
+
+后台页面是工作界面。紧凑表格、稳定筛选、清晰空状态和可靠分页，比夸张视觉更重要。
+
+目标不是打动访客，而是让运营人员不用碰生产 SQL 就能解决客户问题。

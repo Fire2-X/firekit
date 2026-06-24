@@ -1,0 +1,69 @@
+import { BlogLayout } from "@/features/blog/components/blog-layout";
+
+export const blog = {
+  author: { name: "StartKit Team", src: "/avatar.jpeg" },
+  date: "2026-05-22",
+  title: "从 Starter Kit 到可上线的 AI SaaS",
+  description:
+    "如何在不破坏 auth、billing 和 credits 的前提下，把 AI SaaS starter 改造成可上线产品。",
+  image: "/blog-assets/launch-ai-saas-from-starter/cover.svg",
+};
+
+export const metadata = {
+  title: blog.title,
+  description: blog.description,
+  openGraph: {
+    images: [blog.image],
+  },
+};
+
+export default (props) => <BlogLayout blog={blog} {...props} />;
+
+## 先让基础能力保持无聊
+
+从 starter 出发最快的方式，不是重写所有东西。Auth、billing、credits 和 admin workflow 应该尽量沿用现有架构，直到你的产品核心功能稳定。
+
+定制应该从边缘开始：文案、定价、文档和核心 AI 工作流。
+
+## 先替换 demo workflow
+
+第一个产品里程碑应该是一个真实用户闭环：
+
+1. 用户登录。
+2. 用户消耗积分。
+3. AI 任务执行。
+4. 结果保存或展示。
+5. 如果失败，必要时退回积分。
+
+当这个闭环跑通后，产品就有了可靠中心。
+
+## 用量清晰后再调定价
+
+很多团队会先设计定价，再做产品。AI 应用最好反过来：先搞清楚一次成功生成的成本、重试率和用户复访频率。
+
+然后再调整：
+
+- 订阅积分额度
+- 订阅赠送额度
+- 注册奖励
+- 每月发放计划
+
+定价应该来自真实使用经济模型，而不是猜测。
+
+## 保持后台可用
+
+上线前，确保不用发版也能回答客服问题：
+
+- 这个用户是谁？
+- 付款是否完成？
+- 积分为什么变化？
+- 当前显示哪个套餐？
+- 最近一次生成是否失败？
+
+如果后台回答不了这些问题，生产支持就会退回到直接查数据库。
+
+## 用更少模块上线
+
+删掉不用的页面和模块。一个更小的 starter 派生应用更容易解释、测试和维护。
+
+目标不是保留模板里的每一个功能，而是留下产品真正需要的部分，同时保住付费使用所依赖的关键一致性。

@@ -1,0 +1,12 @@
+# robots.txt for STARTKIT AI
+# TODO: Replace 'your-domain.com' with your actual domain before deploying
+
+User-agent: *
+Allow: /
+
+# Disallow admin and API pages
+Disallow: /admin/
+Disallow: /api/
+
+# Sitemap location (update domain before deployment)
+Sitemap: https://your-domain.com/sitemap.xml
