@@ -55,10 +55,10 @@ export const DesktopNavbar = () => {
         <Link
           href={`/${locale}`}
           className="group relative inline-flex items-center"
-          aria-label="StartKit home"
+          aria-label="FireKit home"
         >
           <span className="bg-gradient-to-r from-foreground via-primary to-foreground bg-clip-text text-2xl font-black tracking-tight text-transparent drop-shadow-sm transition duration-200 group-hover:opacity-85">
-            StartKit
+            FireKit
           </span>
           <span className="pointer-events-none absolute -bottom-1 left-1/2 h-px w-10 -translate-x-1/2 bg-gradient-to-r from-transparent via-primary/70 to-transparent opacity-70 transition-all duration-200 group-hover:w-16" />
         </Link>

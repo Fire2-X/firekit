@@ -120,7 +120,7 @@ function PreviewGroup({
 function FormPreview() {
   const form = useForm<PreviewFormValues>({
     defaultValues: {
-      email: "founder@startkit.dev",
+      email: "support@researchmaster.ai",
       project: "",
     },
   });
@@ -222,7 +222,7 @@ function SidebarPreview() {
         <SidebarHeader>
           <div className="flex items-center gap-2 font-semibold">
             <ShieldCheck className="size-5 text-primary" />
-            StartKit
+            FireKit
           </div>
         </SidebarHeader>
         <SidebarContent>

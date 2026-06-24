@@ -15,7 +15,7 @@ const {
   () => ({
     profileMock: {
       id: "user_123",
-      name: "StartKit Builder",
+      name: "FireKit Builder",
       email: "builder@example.com",
       emailVerified: true,
       credits: 420,
@@ -92,7 +92,7 @@ vi.mock("@/modules/auth/client", () => ({
     data: {
       user: {
         id: "user_123",
-        name: "StartKit Builder",
+        name: "FireKit Builder",
         email: "builder@example.com",
         emailVerified: true,
       },
@@ -158,7 +158,7 @@ describe("SettingsPage", () => {
     render(<SettingsPage />);
 
     expect(screen.getByRole("heading", { name: "Settings" })).toBeInTheDocument();
-    expect(await screen.findByText("StartKit Builder")).toBeInTheDocument();
+    expect(await screen.findByText("FireKit Builder")).toBeInTheDocument();
     expect(screen.getByRole("button", { name: "Edit display name" })).toBeInTheDocument();
     expect(screen.getByText("420")).toBeInTheDocument();
     expect(screen.getByText("Basic")).toBeInTheDocument();

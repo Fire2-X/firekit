@@ -37,7 +37,7 @@ export function generatePageMetadata({
       title,
       description,
       url: canonicalUrl,
-      siteName: 'STARTKIT AI',
+      siteName: 'FIREKIT AI',
       images: [
         {
           url: ogImage,

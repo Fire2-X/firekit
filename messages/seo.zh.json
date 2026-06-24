@@ -1,36 +1,36 @@
 {
   "home": {
-    "title": "StartKit AI - 快速将您的 AI SaaS 产品投入生产",
-    "description": "StartKit AI 是一个提供基础服务的平台,您只需要关注业务实现即可。",
+    "title": "FireKit AI - 快速将您的 AI SaaS 产品投入生产",
+    "description": "FireKit AI 是一个提供基础服务的平台,您只需要关注业务实现即可。",
     "ogImage": "https://gips2.baidu.com/it/u=195724436,3554684702&fm=3028&app=3028&f=JPEG&fmt=auto?w=1280&h=960"
   },
   "pricing": {
-    "title": "定价方案 - StartKit AI SaaS 入门套件",
-    "description": "为您的 AI SaaS 选择完美的方案。此定价模块由 StartKit Starter 构建 - 与 Stripe 完全集成,支持订阅支付。",
+    "title": "定价方案 - FireKit AI SaaS 入门套件",
+    "description": "为您的 AI SaaS 选择完美的方案。此定价模块由 FireKit Starter 构建 - 与 Stripe 完全集成,支持订阅支付。",
     "ogImage": "https://gips2.baidu.com/it/u=195724436,3554684702&fm=3028&app=3028&f=JPEG&fmt=auto?w=1280&h=960"
   },
   "blog": {
-    "title": "博客 - StartKit AI",
+    "title": "博客 - FireKit AI",
     "description": "来自我们团队的最新见解与更新。了解 AI SaaS 开发、以及构建生产级应用的最佳实践。",
     "ogImage": "https://gips2.baidu.com/it/u=195724436,3554684702&fm=3028&app=3028&f=JPEG&fmt=auto?w=1280&h=960"
   },
   "terms": {
-    "title": "服务条款 - StartKit AI",
-    "description": "阅读我们的服务条款,了解使用 StartKit AI 平台的规则和指南。",
+    "title": "服务条款 - FireKit AI",
+    "description": "阅读我们的服务条款,了解使用 FireKit AI 平台的规则和指南。",
     "ogImage": "https://gips2.baidu.com/it/u=195724436,3554684702&fm=3028&app=3028&f=JPEG&fmt=auto?w=1280&h=960"
   },
   "privacy": {
-    "title": "隐私政策 - StartKit AI",
-    "description": "了解 StartKit AI 如何收集、使用和保护您的个人信息和数据。",
+    "title": "隐私政策 - FireKit AI",
+    "description": "了解 FireKit AI 如何收集、使用和保护您的个人信息和数据。",
     "ogImage": "https://gips2.baidu.com/it/u=195724436,3554684702&fm=3028&app=3028&f=JPEG&fmt=auto?w=1280&h=960"
   },
   "cookies": {
-    "title": "Cookie 政策 - StartKit AI",
-    "description": "了解 StartKit AI 如何在我们的平台上使用 cookies 和类似的跟踪技术。",
+    "title": "Cookie 政策 - FireKit AI",
+    "description": "了解 FireKit AI 如何在我们的平台上使用 cookies 和类似的跟踪技术。",
     "ogImage": "https://gips2.baidu.com/it/u=195724436,3554684702&fm=3028&app=3028&f=JPEG&fmt=auto?w=1280&h=960"
   },
   "refund": {
-    "title": "退款政策 - StartKit AI",
+    "title": "退款政策 - FireKit AI",
     "description": "查看我们的退款政策,了解申请退款的条件和流程。",
     "ogImage": "https://gips2.baidu.com/it/u=195724436,3554684702&fm=3028&app=3028&f=JPEG&fmt=auto?w=1280&h=960"
   }

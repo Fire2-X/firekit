@@ -4,7 +4,7 @@ This file contains the high-priority rules for coding agents working in this rep
 
 ## Project
 
-`startkit-starter` is a production-oriented AI SaaS starter for teaching AI coding and launching commercial AI products quickly.
+`firekit-starter` is a production-oriented AI SaaS starter for teaching AI coding and launching commercial AI products quickly.
 
 The repo includes Firebase Google auth, optional Cloudflare Turnstile, Stripe subscriptions, credit ledger accounting, admin operations, AI tools, uploads, feedback email, marketing/legal pages, blog, docs, and `next-intl` localization for English and Chinese.
 

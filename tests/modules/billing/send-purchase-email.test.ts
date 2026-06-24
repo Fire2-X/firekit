@@ -29,7 +29,7 @@ describe("sendPurchaseEmail", () => {
     expect(sendEmail).toHaveBeenCalledWith(
       expect.objectContaining({
         to: "buyer@example.com",
-        subject: "Purchase Confirmation - StartKit AI",
+        subject: "Purchase Confirmation - FireKit AI",
         html: expect.stringContaining("pi_123"),
       }),
     );

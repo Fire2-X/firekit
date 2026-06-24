@@ -1,9 +1,9 @@
 {
   "common": {
     "brand": {
-      "name": "STARTKIT",
-      "tagline": "StartKit Labs",
-      "copyright": "Copyright © 2026 StartKit Labs",
+      "name": "FIREKIT",
+      "tagline": "FireKit",
+      "copyright": "Copyright © 2026 FireKit",
       "allRightsReserved": "All rights reserved"
     },
     "actions": {
@@ -61,7 +61,7 @@
   "hero": {
     "badge": "⚡ A Sass Starter Kit Base Next.js",
     "title": "Production-Ready Next.js\nSaaS Starter Kit",
-    "description": "A low-barrier SaaS starter for anyone to use. StartKit gives you auth, billing, credits, admin tools, and AI features so you can build and launch faster.",
+    "description": "A low-barrier SaaS starter for anyone to use. FireKit gives you auth, billing, credits, admin tools, and AI features so you can build and launch faster.",
     "cta": {
       "primary": "View Docs",
       "secondary": "Get Code"
@@ -69,7 +69,7 @@
   },
   "features": {
     "title": "A SaaS Foundation Built for AI Shipping",
-    "subtitle": "StartKit keeps the production basics in place so you can focus your AI coding sessions on product behavior, not boilerplate.",
+    "subtitle": "FireKit keeps the production basics in place so you can focus your AI coding sessions on product behavior, not boilerplate.",
     "items": {
       "aiOptimized": {
         "title": "AI-Readable Codebase",
@@ -151,7 +151,7 @@
   },
   "cta": {
     "title": "Ready to Ship Your AI SaaS?",
-    "description": "Join hundreds of developers who launched their SaaS products with StartKit and Vibe Coding.",
+    "description": "Join hundreds of developers who launched their SaaS products with FireKit and Vibe Coding.",
     "button": "Get Code"
   },
   "auth": {

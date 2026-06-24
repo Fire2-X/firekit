@@ -33,7 +33,7 @@ describe("BlogCard", () => {
     description: "A short description for the sample post.",
     date: "2026-05-23",
     author: {
-      name: "StartKit Team",
+      name: "Fire2-X",
       src: "/avatar.jpeg",
     },
   };

@@ -5,19 +5,19 @@ description: Transactional emails via Resend.
 
 ## Overview
 
-StartKit Starter uses Resend for transactional emails. Application code imports the provider-hidden facade from `extensions/email`, while the Resend-specific adapter stays inside `extensions/email/providers/resend.ts`.
+FireKit Starter uses Resend for transactional emails. Application code imports the provider-hidden facade from `extensions/email`, while the Resend-specific adapter stays inside `extensions/email/providers/resend.ts`.
 
 ## Email Types
 
-| Email                 | Trigger                  | Implementation                    |
-| --------------------- | ------------------------ | --------------------------------- |
-| Purchase Confirmation | Payment webhook          | `extensions/email/templates.ts`   |
+| Email                 | Trigger         | Implementation                  |
+| --------------------- | --------------- | ------------------------------- |
+| Purchase Confirmation | Payment webhook | `extensions/email/templates.ts` |
 
 ## Configuration
 
 ```ini
 RESEND_API_KEY="re_..."
-RESEND_FROM_EMAIL="StartKit <onboarding@resend.dev>"
+RESEND_FROM_EMAIL="FireKit <onboarding@resend.dev>"
 RESEND_REPLY_TO="support@example.com"
 ```
 
@@ -27,7 +27,7 @@ For local testing without a verified sending domain, use Resend's `onboarding@re
 
 ### Production
 
-For production, verify your sending domain in Resend and set `RESEND_FROM_EMAIL` to an address on that domain, such as `StartKit <noreply@mail.example.com>`.
+For production, verify your sending domain in Resend and set `RESEND_FROM_EMAIL` to an address on that domain, such as `FireKit <noreply@mail.example.com>`.
 
 ## Email Bodies
 

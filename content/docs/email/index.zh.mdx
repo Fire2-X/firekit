@@ -5,19 +5,19 @@ description: 基于 Resend 的交易邮件。
 
 ## 概述
 
-StartKit Starter 使用 Resend 发送交易邮件。业务代码只从 `extensions/email` 导入隐藏 provider 的统一封装，Resend 具体适配器位于 `extensions/email/providers/resend.ts`。
+FireKit Starter 使用 Resend 发送交易邮件。业务代码只从 `extensions/email` 导入隐藏 provider 的统一封装，Resend 具体适配器位于 `extensions/email/providers/resend.ts`。
 
 ## 邮件类型
 
-| 邮件         | 触发条件       | 实现方式                    |
-| ------------ | -------------- | --------------------------- |
-| 购买确认     | 支付 webhook   | `extensions/email/templates.ts` |
+| 邮件     | 触发条件     | 实现方式                        |
+| -------- | ------------ | ------------------------------- |
+| 购买确认 | 支付 webhook | `extensions/email/templates.ts` |
 
 ## 配置
 
 ```ini
 RESEND_API_KEY="re_..."
-RESEND_FROM_EMAIL="StartKit <onboarding@resend.dev>"
+RESEND_FROM_EMAIL="FireKit <onboarding@resend.dev>"
 RESEND_REPLY_TO="support@example.com"
 ```
 
@@ -27,7 +27,7 @@ RESEND_REPLY_TO="support@example.com"
 
 ### 生产环境
 
-生产环境需要在 Resend 中验证发送域名，并将 `RESEND_FROM_EMAIL` 设置为该域名下的地址，例如 `StartKit <noreply@mail.example.com>`。
+生产环境需要在 Resend 中验证发送域名，并将 `RESEND_FROM_EMAIL` 设置为该域名下的地址，例如 `FireKit <noreply@mail.example.com>`。
 
 ## 邮件内容
 

@@ -70,7 +70,7 @@ describe("Footer contact actions", () => {
     expect(screen.getByText("Contact us")).toBeInTheDocument();
     expect(screen.getByRole("link", { name: "Open Discord community" })).toHaveAttribute(
       "href",
-      "https://discord.example.com/startkit",
+      "https://discord.example.com/firekit",
     );
     expect(screen.getByRole("link", { name: "Email support" })).toHaveAttribute(
       "href",

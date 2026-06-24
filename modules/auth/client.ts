@@ -33,7 +33,7 @@ export type UseSessionResult = {
   error: Error | null;
 };
 
-const SERVER_SESSION_READY_EVENT = "startkit:server-session-ready";
+const SERVER_SESSION_READY_EVENT = "firekit:server-session-ready";
 let explicitSignInInProgress = false;
 
 function mapFirebaseUser(firebaseUser: FirebaseUser): ClientSessionUser {

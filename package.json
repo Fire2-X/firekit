@@ -1,11 +1,11 @@
 {
-  "name": "startkit-starter",
+  "name": "firekit-starter",
   "version": "0.1.0",
   "description": "The first AI SaaS starter built for vibe coding. Ship production-ready AI SaaS using Cursor, Claude Code, or Windsurf.",
   "private": true,
   "repository": {
     "type": "git",
-    "url": "git@codeup.aliyun.com:600e8289640593207be3201e/NoxRobot/Client/fire2-startkit.git"
+    "url": "git@github.com:Fire2-X/firekit.git"
   },
   "keywords": [
     "vibe-coding",
@@ -16,7 +16,7 @@
     "claude-code",
     "windsurf"
   ],
-  "author": "StartKit Labs",
+  "author": "Fire2-X",
   "license": "MIT",
   "scripts": {
     "postinstall": "pnpm run generate:docs",

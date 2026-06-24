@@ -1,9 +1,9 @@
 {
   "common": {
     "brand": {
-      "name": "STARTKIT",
-      "tagline": "StartKit Labs",
-      "copyright": "版权所有 © 2026 StartKit Labs",
+      "name": "FIREKIT",
+      "tagline": "FireKit",
+      "copyright": "版权所有 © 2026 FireKit",
       "allRightsReserved": "保留所有权利"
     },
     "actions": {
@@ -61,7 +61,7 @@
   "hero": {
     "badge": "⚡ 基于Next.js 的 SaaS 开发套件",
     "title": "生产级 Next.js SaaS Starter Kit",
-    "description": "低门槛、任何人都能上手的 SaaS 启动套件。StartKit 内置认证、支付、积分、后台管理和 AI 功能，帮你更快构建并上线产品。",
+    "description": "低门槛、任何人都能上手的 SaaS 启动套件。FireKit 内置认证、支付、积分、后台管理和 AI 功能，帮你更快构建并上线产品。",
     "cta": {
       "primary": "马上开始",
       "secondary": "查看文档"
@@ -69,7 +69,7 @@
   },
   "features": {
     "title": "为 AI 交付而生的 SaaS 基础",
-    "subtitle": "StartKit 先把生产基础打牢，让你的 AI 编码时间集中在产品行为上，而不是重复搭建样板代码。",
+    "subtitle": "FireKit 先把生产基础打牢，让你的 AI 编码时间集中在产品行为上，而不是重复搭建样板代码。",
     "items": {
       "aiOptimized": {
         "title": "AI 易读的代码结构",
@@ -151,7 +151,7 @@
   },
   "cta": {
     "title": "准备好交付您的 AI SaaS 产品了吗？",
-    "description": "通过 StartKit 快速发布了自己的 SaaS 产品。",
+    "description": "通过 FireKit 快速发布了自己的 SaaS 产品。",
     "button": "获取代码"
   },
   "auth": {

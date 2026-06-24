@@ -30,7 +30,7 @@ export const docsLocaleConfig: Record<
     },
   },
   zh: {
-    navTitle: 'StartKit 文档',
+    navTitle: 'FireKit 文档',
     descriptionTemplate: (title) =>
       `${title}的使用文档，来自 ${websiteConfig.docsName}。`,
     ui: {

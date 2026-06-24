@@ -25,7 +25,7 @@ export function createPurchaseEmailHtml(orderDetails: PurchaseEmailTemplateInput
         View Credits
       </a>
       <p style="color: #999; font-size: 14px; margin-top: 30px;">
-        Thank you for choosing StartKit AI!
+        Thank you for choosing FireKit AI!
       </p>
     </div>
   `;

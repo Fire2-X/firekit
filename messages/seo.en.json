@@ -1,36 +1,36 @@
 {
   "home": {
-    "title": "StartKit AI - Quickly Bring Your AI SaaS Product to Production",
-    "description": "StartKit AI is a platform that provides the foundational services you need, so you can focus on building your business.",
+    "title": "FireKit AI - Quickly Bring Your AI SaaS Product to Production",
+    "description": "FireKit AI is a platform that provides the foundational services you need, so you can focus on building your business.",
     "ogImage": "https://gips2.baidu.com/it/u=195724436,3554684702&fm=3028&app=3028&f=JPEG&fmt=auto?w=1280&h=960"
   },
   "pricing": {
-    "title": "Pricing - StartKit AI SaaS Starter",
-    "description": "Choose the perfect plan for your AI SaaS. This pricing section is built with StartKit Starter - fully integrated with Stripe for recurring payments.",
+    "title": "Pricing - FireKit AI SaaS Starter",
+    "description": "Choose the perfect plan for your AI SaaS. This pricing section is built with FireKit Starter - fully integrated with Stripe for recurring payments.",
     "ogImage": "https://gips2.baidu.com/it/u=195724436,3554684702&fm=3028&app=3028&f=JPEG&fmt=auto?w=1280&h=960"
   },
   "blog": {
-    "title": "Blog - StartKit AI",
+    "title": "Blog - FireKit AI",
     "description": "Latest insights and updates from our team. Learn about AI SaaS development and best practices for building production-ready applications.",
     "ogImage": "https://gips2.baidu.com/it/u=195724436,3554684702&fm=3028&app=3028&f=JPEG&fmt=auto?w=1280&h=960"
   },
   "terms": {
-    "title": "Terms of Service - StartKit AI",
-    "description": "Read our terms of service to understand the rules and guidelines for using StartKit AI platform.",
+    "title": "Terms of Service - FireKit AI",
+    "description": "Read our terms of service to understand the rules and guidelines for using FireKit AI platform.",
     "ogImage": "https://gips2.baidu.com/it/u=195724436,3554684702&fm=3028&app=3028&f=JPEG&fmt=auto?w=1280&h=960"
   },
   "privacy": {
-    "title": "Privacy Policy - StartKit AI",
-    "description": "Learn how StartKit AI collects, uses, and protects your personal information and data.",
+    "title": "Privacy Policy - FireKit AI",
+    "description": "Learn how FireKit AI collects, uses, and protects your personal information and data.",
     "ogImage": "https://gips2.baidu.com/it/u=195724436,3554684702&fm=3028&app=3028&f=JPEG&fmt=auto?w=1280&h=960"
   },
   "cookies": {
-    "title": "Cookie Policy - StartKit AI",
-    "description": "Understand how StartKit AI uses cookies and similar tracking technologies on our platform.",
+    "title": "Cookie Policy - FireKit AI",
+    "description": "Understand how FireKit AI uses cookies and similar tracking technologies on our platform.",
     "ogImage": "https://gips2.baidu.com/it/u=195724436,3554684702&fm=3028&app=3028&f=JPEG&fmt=auto?w=1280&h=960"
   },
   "refund": {
-    "title": "Refund Policy - StartKit AI",
+    "title": "Refund Policy - FireKit AI",
     "description": "Review our refund policy to understand the conditions and process for requesting refunds.",
     "ogImage": "https://gips2.baidu.com/it/u=195724436,3554684702&fm=3028&app=3028&f=JPEG&fmt=auto?w=1280&h=960"
   }

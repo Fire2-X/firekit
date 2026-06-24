@@ -5,7 +5,7 @@ description: Firebase Google 登录和服务端会话模型。
 
 ## 概述
 
-StartKit Starter 使用 Firebase Auth 进行 Google 登录，并使用 HttpOnly 服务端 session cookie 做服务端鉴权。Firebase 专属服务端代码隐藏在 auth provider adapter 后面，因此 API route 不直接依赖 Firebase Admin。邮箱密码登录、邮箱验证、忘记密码和重置密码流程已经移除。
+FireKit Starter 使用 Firebase Auth 进行 Google 登录，并使用 HttpOnly 服务端 session cookie 做服务端鉴权。Firebase 专属服务端代码隐藏在 auth provider adapter 后面，因此 API route 不直接依赖 Firebase Admin。邮箱密码登录、邮箱验证、忘记密码和重置密码流程已经移除。
 
 ### 支持的认证方式
 
@@ -48,8 +48,8 @@ Cloudflare Turnstile 是可选配置。设置了 `NEXT_PUBLIC_CLOUDFLARE_TURNSTI
 
 ### 路由保护
 
-| 路由分组      | 保护方式                                |
-| ------------- | --------------------------------------- |
-| `(protected)` | 需要登录 — 重定向到 `/?auth=login`      |
-| `(admin)`     | 需要 `role='admin'`                     |
-| `(marketing)` | 公开                                    |
+| 路由分组      | 保护方式                           |
+| ------------- | ---------------------------------- |
+| `(protected)` | 需要登录 — 重定向到 `/?auth=login` |
+| `(admin)`     | 需要 `role='admin'`                |
+| `(marketing)` | 公开                               |

@@ -22,7 +22,7 @@ export async function sendPurchaseEmail(
 
   return sendEmail({
     to: email,
-    subject: "Purchase Confirmation - StartKit AI",
+    subject: "Purchase Confirmation - FireKit AI",
     html: createPurchaseEmailHtml(orderDetails),
   });
 }

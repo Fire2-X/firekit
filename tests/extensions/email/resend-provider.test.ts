@@ -11,7 +11,7 @@ describe("Resend email provider", () => {
     vi.clearAllMocks();
     global.fetch = fetchMock;
     process.env.RESEND_API_KEY = "re_test";
-    process.env.RESEND_FROM_EMAIL = "StartKit <onboarding@resend.dev>";
+    process.env.RESEND_FROM_EMAIL = "FireKit <onboarding@resend.dev>";
     delete process.env.RESEND_REPLY_TO;
     fetchMock.mockResolvedValue({
       ok: true,
@@ -50,7 +50,7 @@ describe("Resend email provider", () => {
           "Content-Type": "application/json",
         },
         body: JSON.stringify({
-          from: "StartKit <onboarding@resend.dev>",
+          from: "FireKit <onboarding@resend.dev>",
           to: ["one@example.com", "two@example.com"],
           subject: "Feedback",
           html: "<p>Hello</p>",
